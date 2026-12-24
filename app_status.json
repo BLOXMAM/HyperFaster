@@ -1,5 +1,5 @@
 {
-  "is_closed": false,
+  "is_closed": true,
   "close_title": "التطبيق متوقف حالياً",
   "close_message": "تم إغلاق التطبيق نهائياً ولن يعمل بعد الآن.",
   "is_maintenance": false,
